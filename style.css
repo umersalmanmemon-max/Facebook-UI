@@ -1,0 +1,762 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* container styling */
+.container {
+    height: 100vh;
+    width: 100%;
+    background: #f2f4f7;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+/* facebook logo styling */
+.F-logo img {
+    height: 100px;
+
+}
+
+/* form content styling */
+.form-content {
+    height: 620px;
+    width: 455px;
+    background: #ffffff;
+    box-shadow: rgba(68, 68, 68, 0.399) 0px 3px 8px 3px;
+    border-radius: 8px;
+
+}
+
+/* head content styling */
+.head-content {
+    line-height: 30px;
+}
+
+/* h1 styling*/
+.head-content h1 {
+    margin-top: 15px;
+    font-size: 25px;
+    font-family: Helvetica;
+    text-align: center;
+}
+
+/* head-content p styling */
+.head-content p {
+    font-size: 14px;
+    color: #606770;
+    font-family: Helvetica;
+    text-align: center;
+}
+
+/* hr styling */
+hr {
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+/* name field styling */
+.name-field {
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+/* name field inputs styling */
+.First-name input,
+.Sir-name input {
+    height: 40px;
+    width: 205px;
+    padding: 11px;
+    font-size: 16px;
+    border-radius: 6px;
+    outline: none;
+    border-color: #00000067;
+}
+
+/* name field input focus styling */
+.First-name input:focus {
+    border-color: #0866ff;
+}
+
+.Sir-name input:focus {
+    border-color: #0866ff;
+}
+
+/* DOB and gender styling */
+.date-of-birth,
+.gender {
+    font-size: 13px;
+    font-family: Helvetica;
+    color: #606770;
+    padding-left: 15px;
+    margin-top: 8px;
+}
+
+/* Qustion icon */
+.date-of-birth i,
+.gender i {
+    font-size: 12px;
+}
+
+/* drop down lists */
+.form-D-M-Y {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+/* drop down select */
+.form-D-M-Y select {
+    height: 36px;
+    width: 130px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border-color: rgba(0, 0, 0, 0.395);
+    font-size: 15px;
+    font-family: Helvetica;
+}
+
+/* drop down focus */
+.form-D-M-Y select:focus {
+
+    border: 2.5px solid black;
+}
+
+/* radio btns */
+.gender-radio-btn {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 8px;
+}
+
+.Female,
+.Male,
+.Custom {
+    height: 36px;
+    width: 130px;
+    border: 1px solid;
+    border-color: rgba(0, 0, 0, 0.395);
+    display: flex;
+    align-items: center;
+    padding: 0px 28px 0px 10px;
+    border-radius: 6px;
+    font-family: Helvetica;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.Female label,
+.Custom label,
+.Male label {
+    cursor: pointer;
+}
+
+.Female label input,
+.Custom label input {
+    position: relative;
+    left: 40px;
+    top: 1.5px;
+    cursor: pointer;
+}
+
+.Male label input {
+    position: relative;
+    left: 60px;
+    top: 1.5px;
+    cursor: pointer;
+}
+
+.two-inputs {
+    padding: 0px 15px;
+    margin-top: 10px;
+}
+
+.M-no-or-E-address input,
+.Pssword input {
+    height: 40px;
+    width: 100%;
+    font-size: 16px;
+    padding: 11px;
+    border-radius: 6px;
+    outline: none;
+    border-color: rgba(0, 0, 0, 0.395);
+    border-color: #00000067;
+    margin: 5px 0px;
+}
+
+.M-no-or-E-address input:focus {
+    border-color: #0866ff;
+}
+
+.Pssword input:focus {
+    border-color: #0866ff;
+}
+
+.bottom-p-1 {
+    padding-left: 15px;
+    font-size: 12px;
+    font-family: Helvetica;
+    color: #626365;
+    margin: 11px 0px;
+}
+
+.bottom-p-2 {
+    padding-left: 15px;
+    font-size: 12px;
+    font-family: Helvetica;
+    color: #626365;
+    padding-right: 15px;
+}
+
+.bottom-p-1 a {
+    text-decoration: none;
+    color: #385898;
+}
+
+.bottom-p-2 a {
+    text-decoration: none;
+    color: #385898;
+}
+
+.bottom-p-1 a,
+.bottom-p-2 a:hover {
+    text-decoration: underline;
+}
+
+.Sign-up-btn a {
+    position: relative;
+    height: 38px;
+    width: 42%;
+    background: #42b72a;
+    color: white;
+    outline: none;
+    border-radius: 8px;
+    border-color: #42b72a;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0px 30%;
+    top: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-family: Helvetica;
+
+}
+
+.Sign-up-btn a:hover {
+    background: #379c23;
+}
+
+.A-ready-A {
+    margin: 50px 0px;
+}
+
+.A-ready-A h2 a {
+
+    font-size: 17px;
+    color: #1877f2;
+    text-decoration: none;
+    font-family: Helvetica;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: normal;
+    padding: 10px 0px;
+}
+
+.A-ready-A h2 a:hover {
+    text-decoration: underline;
+}
+
+@media only screen and (max-width:425px) {
+
+    .form-content {
+        width: 100%;
+        height: 95vh;
+    }
+
+    .F-logo img {
+        height: 70px;
+
+    }
+
+    .First-name input,
+    .Sir-name input {
+        height: 40px;
+        width: 200px;
+        padding: 11px;
+        font-size: 16px;
+        border-radius: 6px;
+        outline: none;
+        border-color: #00000067;
+    }
+
+    .form-D-M-Y select {
+        height: 36px;
+        width: 130px;
+        margin-top: 6px;
+        border-radius: 6px;
+        border-color: rgba(0, 0, 0, 0.395);
+        font-size: 15px;
+        font-family: Helvetica;
+    }
+
+    .Female,
+    .Male,
+    .Custom {
+        height: 36px;
+        width: 130px;
+        border: 1px solid;
+        border-color: rgba(0, 0, 0, 0.395);
+        display: flex;
+        align-items: center;
+        padding: 0px 28px 0px 10px;
+        border-radius: 6px;
+        font-family: Helvetica;
+        font-size: 15px;
+        cursor: pointer;
+    }
+
+    .Female label input,
+    .Custom label input {
+        position: relative;
+        left: 50px;
+        top: 1.5px;
+        cursor: pointer;
+    }
+
+    .Male label input {
+        position: relative;
+        left: 70px;
+        top: 1.5px;
+        cursor: pointer;
+    }
+}
+
+@media only screen and (max-width:430px) {
+
+    .form-content {
+        width: 100%;
+        height: 95vh;
+    }
+
+    .F-logo img {
+        height: 70px;
+
+    }
+
+    .First-name input,
+    .Sir-name input {
+        height: 40px;
+        width: 200px;
+        padding: 11px;
+        font-size: 16px;
+        border-radius: 6px;
+        outline: none;
+        border-color: #00000067;
+    }
+
+    .form-D-M-Y select {
+        height: 36px;
+        width: 130px;
+        margin-top: 6px;
+        border-radius: 6px;
+        border-color: rgba(0, 0, 0, 0.395);
+        font-size: 15px;
+        font-family: Helvetica;
+    }
+
+    .Female,
+    .Male,
+    .Custom {
+        height: 36px;
+        width: 130px;
+        border: 1px solid;
+        border-color: rgba(0, 0, 0, 0.395);
+        display: flex;
+        align-items: center;
+        padding: 0px 28px 0px 10px;
+        border-radius: 6px;
+        font-family: Helvetica;
+        font-size: 15px;
+        cursor: pointer;
+    }
+
+    .Female label input,
+    .Custom label input {
+        position: relative;
+        left: 50px;
+        top: 1.5px;
+        cursor: pointer;
+    }
+
+    .Male label input {
+        position: relative;
+        left: 70px;
+        top: 1.5px;
+        cursor: pointer;
+    }
+}
+
+@media only screen and (max-width:375px) {
+    .form-content {
+        width: auto;
+        height: 100%;
+    }
+
+    .F-logo img {
+        height: 70px;
+
+    }
+
+    .First-name input,
+    .Sir-name input {
+        height: 40px;
+        width: 175px;
+        padding: 11px;
+        font-size: 16px;
+        border-radius: 6px;
+        outline: none;
+        border-color: #00000067;
+    }
+
+    .form-D-M-Y select {
+        height: 36px;
+        width: 110px;
+        margin-top: 6px;
+        border-radius: 6px;
+        border-color: rgba(0, 0, 0, 0.395);
+        font-size: 15px;
+        font-family: Helvetica;
+    }
+
+    .Female,
+    .Male,
+    .Custom {
+        height: 36px;
+        width: 110px;
+        border: 1px solid;
+        border-color: rgba(0, 0, 0, 0.395);
+        display: flex;
+        align-items: center;
+        padding: 0px 28px 0px 10px;
+        border-radius: 6px;
+        font-family: Helvetica;
+        font-size: 15px;
+        cursor: pointer;
+    }
+
+    .Female label input,
+    .Custom label input {
+        position: relative;
+        left: 30px;
+        top: 1.5px;
+        cursor: pointer;
+    }
+
+    .Male label input {
+        position: relative;
+        left: 50px;
+        top: 1.5px;
+        cursor: pointer;
+    }
+}
+
+@media only screen and (max-width:390px) {
+    .form-content {
+        width: auto;
+        height: 90vh;
+    }
+
+    .F-logo img {
+        height: 70px;
+
+    }
+
+    .First-name input,
+    .Sir-name input {
+        height: 40px;
+        width: 175px;
+        padding: 11px;
+        font-size: 16px;
+        border-radius: 6px;
+        outline: none;
+        border-color: #00000067;
+    }
+
+    .form-D-M-Y select {
+        height: 36px;
+        width: 110px;
+        margin-top: 6px;
+        border-radius: 6px;
+        border-color: rgba(0, 0, 0, 0.395);
+        font-size: 15px;
+        font-family: Helvetica;
+    }
+
+    .Female,
+    .Male,
+    .Custom {
+        height: 36px;
+        width: 110px;
+        border: 1px solid;
+        border-color: rgba(0, 0, 0, 0.395);
+        display: flex;
+        align-items: center;
+        padding: 0px 28px 0px 10px;
+        border-radius: 6px;
+        font-family: Helvetica;
+        font-size: 15px;
+        cursor: pointer;
+    }
+
+    .Female label input,
+    .Custom label input {
+        position: relative;
+        left: 30px;
+        top: 1.5px;
+        cursor: pointer;
+    }
+
+    .Male label input {
+        position: relative;
+        left: 50px;
+        top: 1.5px;
+        cursor: pointer;
+    }
+}
+
+@media only screen and (max-width:360px) {
+
+    /* .container{
+        height: 100vh;
+        width: 100%;
+    } */
+    .form-content {
+        width: 100%;
+        height: 95vh;
+    }
+
+    .F-logo img {
+        height: 70px;
+
+    }
+
+    .First-name input,
+    .Sir-name input {
+        height: 40px;
+        width: 170px;
+        padding: 11px;
+        font-size: 16px;
+        border-radius: 6px;
+        outline: none;
+        border-color: #00000067;
+    }
+
+    .form-D-M-Y select {
+        height: 36px;
+        width: 108px;
+        margin-top: 6px;
+        border-radius: 6px;
+        border-color: rgba(0, 0, 0, 0.395);
+        font-size: 15px;
+        font-family: Helvetica;
+    }
+
+    .Female,
+    .Male,
+    .Custom {
+        height: 36px;
+        width: 110px;
+        border: 1px solid;
+        border-color: rgba(0, 0, 0, 0.395);
+        display: flex;
+        align-items: center;
+        padding: 0px 28px 0px 10px;
+        border-radius: 6px;
+        font-family: Helvetica;
+        font-size: 15px;
+        cursor: pointer;
+    }
+
+    .Female label input,
+    .Custom label input {
+        position: relative;
+        left: 30px;
+        top: 1.5px;
+        cursor: pointer;
+    }
+
+    .Male label input {
+        position: relative;
+        left: 50px;
+        top: 1.5px;
+        cursor: pointer;
+    }
+}
+
+ /* @media only screen and (max-width:853px) {
+
+    
+    .form-content {
+        height: 950px;
+        width: 655px;
+        background: #ffffff;
+        box-shadow: rgba(68, 68, 68, 0.399) 0px 3px 8px 3px;
+        border-radius: 8px;
+    }
+
+    .F-logo img {
+        height: 120px;
+
+    }
+
+    .head-content h1 {
+        margin-top: 15px;
+        font-size: 30px;
+        font-family: Helvetica;
+        text-align: center;
+    }
+
+
+    .head-content p {
+        font-size: 22px;
+        color: #606770;
+        font-family: Helvetica;
+        text-align: center;
+    }
+
+    .date-of-birth,
+    .gender {
+        font-size: 19px;
+        font-family: Helvetica;
+        color: #606770;
+        padding-left: 15px;
+        margin-top: 8px;
+    }
+
+   
+    .date-of-birth i,
+    .gender i {
+        font-size: 18px;
+    }
+
+    .First-name input,
+    .Sir-name input {
+        height: 60px;
+        width: 305px;
+        padding: 11px;
+        font-size: 22px;
+        border-radius: 6px;
+        outline: none;
+        border-color: #00000067;
+    }
+
+    .form-D-M-Y select {
+        height: 50px;
+        width: 200px;
+        margin-top: 6px;
+        border-radius: 6px;
+        border-color: rgba(0, 0, 0, 0.395);
+        font-size: 19px;
+        font-family: Helvetica;
+    }
+
+    .Female,
+    .Male,
+    .Custom {
+        height: 50px;
+        width: 200px;
+        border: 1px solid;
+        border-color: rgba(0, 0, 0, 0.395);
+        display: flex;
+        align-items: center;
+        padding: 0px 28px 0px 10px;
+        border-radius: 6px;
+        font-family: Helvetica;
+        font-size: 19px;
+        cursor: pointer;
+        text-align: center;
+    }
+
+    .Female label input,
+    .Custom label input {
+        position: relative;
+        left: 100px;
+        top: 1.5px;
+        cursor: pointer;
+    }
+
+    .Male label input {
+        position: relative;
+        left: 120px;
+      
+        cursor: pointer;
+        font-size: 19px;
+    }
+
+    .M-no-or-E-address input,
+    .Pssword input {
+        height: 60px;
+        width: 100%;
+        font-size: 20px;
+        padding: 11px;
+        border-radius: 6px;
+        outline: none;
+        border-color: rgba(0, 0, 0, 0.395);
+        border-color: #00000067;
+        margin: 5px 0px;
+    }
+    .bottom-p-1 {
+    padding-left: 15px;
+    font-size: 17px;
+    font-family: Helvetica;
+    color: #626365;
+    margin: 11px 0px;
+}
+
+.bottom-p-2 {
+    padding-left: 15px;
+    font-size: 17px;
+    font-family: Helvetica;
+    color: #626365;
+    padding-right: 15px;
+}
+.Sign-up-btn a {
+    position: relative;
+    height: 60px;
+    width: 52%;
+    background: #42b72a;
+    color: white;
+    outline: none;
+    border-radius: 8px;
+    border-color: #42b72a;
+    font-size: 25px;
+    font-weight: 600;
+    margin: 0px 24%;
+    top: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-family: Helvetica;
+
+}
+.A-ready-A h2 a {
+
+    font-size: 22px;
+    color: #1877f2;
+    text-decoration: none;
+    font-family: Helvetica;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: normal;
+    padding: 10px 0px;
+}
+}  */

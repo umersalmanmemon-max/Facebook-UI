@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook-login or sign up </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./imges/facebook-transparent-icon.avif" type="image/x-icon" class="title-icon">
+
+</head>
+
+<body>
+    <div class="container">
+        <div class="left-box">
+            <img src="https://raw.githubusercontent.com/khankhaznavik-spec/Facebook-UI-Project/796fb3f541023fb200b5baa25e37b61a6ba234b2/imges/facebook-logo.svg" alt="facebook-logo">
+            <span>Facebook helps you connect and share with the people in your life.</span>
+
+        </div>
+        <div class="right-box">
+            <form>
+                <div class="input-email">
+                    <input type="email" required placeholder="Enter address or phone number">
+
+                </div>
+                <div class="input-password">
+                    <input type="password" required placeholder="Password">
+
+                </div>
+                <div class="login-btn">
+                    <button><a href="./dashboard/index.html">Log in</a></button>
+                    <p>Forgotten password?</p>
+                    <hr>
+                </div>
+
+                <div class="Create-btn">
+                    <a href="./create new page/index.html">Create new account</a>
+                </div>
+            </form>
+            <p><a href="">Create a Page</a> for a celebrity, brand or business.</p>
+        </div>
+
+
+    </div>
+    
+        <!-- <div class="footer">
+            <hr>
+            <div class="footer-list">
+
+                <ul>
+                    <a>Signup</a>
+                    <a>Login </a>
+                    <a>Messenger </a>
+                    <a>FacebookLite </a>
+                    <a>Video </a>
+                    <a>MetaPay </a>
+                    <a>MetaStore </a>
+                    <a>MetaQuest </a>
+                    <a>Ray-Ban Meta </a>
+                    <a>Meta AI </a>
+                    <a>Meta AI more content </a>
+                    <a>Instagram </a>
+                    <a>Threads </a>
+                    <a>Voting Information Centre </a>
+                    <a>Privacy Policy </a>
+                    <a>Privacy Centre </a>
+                    <a>About </a>
+                    <a>Create ad </a>
+                    <a>Create Page </a>
+                    <a>Developers </a>
+                    <a>Careers </a>
+                    <a>Cookies </a>
+                    <a>AdChoices </a>
+                    <a>Terms </a>
+                    <a>Help </a>
+                    <a>Contact uploading and non-users </a>
+                </ul>
+                <hr>
+            </div>
+        </div> -->
+    
+</body>
+
+</html>

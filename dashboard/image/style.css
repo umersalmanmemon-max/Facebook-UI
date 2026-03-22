@@ -1,0 +1,287 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f2f4f7;
+}
+
+.container {
+    height: 70vh;
+    width: 100vw;
+    background: #f2f4f7;
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+}
+@media only screen and (max-width:1024px){
+    .container {
+        gap: 20px;
+    }
+}
+@media only screen and (max-width:375px){
+.container {
+    flex-direction: column;
+    gap: 0px;
+}
+.left-box {
+ padding: 0px 5%;   
+}
+.left-box span {
+    text-align: center;
+   
+}
+.left-box img {
+margin: 0px 130px;
+
+}
+.right-box {
+    /* margin: 0px 255%; */
+    height: auto;
+    width: 100%;
+    
+}
+}
+@media only screen and (max-width:390px){
+    .container {
+        flex-direction: column;
+        height: auto;
+        gap: 0px;
+    }
+    .left-box img{
+margin: 0px 115px;
+    }
+    .left-box span {
+      text-align: center;
+    }
+    .left-box{
+        padding:0px 5% ;
+    }
+    .right-box{
+        margin: 0px 20%;
+}
+}
+@media only screen and (max-width:853px){
+    .container {
+        flex-direction: column;
+        height: auto;
+        gap: 0px;
+    }
+    .left-box img{
+margin: 0px 23%;
+    }
+    
+    .left-box span {
+      text-align: center;
+    }
+    .left-box{
+       margin: 0px  18%;
+    }
+    .right-box{
+        margin: 0px 28%;
+}
+}
+.left-box {
+
+    height: 185px;
+    width: 550px;
+    margin-top: 175px;
+
+}
+
+
+.left-box img {
+    /* background: #000; */
+    height: 110px;
+    position: relative;
+    left: -30px;
+
+}
+
+.left-box span {
+
+
+    font-size: 28px;
+    font-family: Helvetica;
+    display: inline-block;
+
+}
+
+.right-box {
+    height: 355px;
+    width: 395px;
+
+    position: relative;
+    top: 150px;
+}
+
+form {
+
+    height: 350px;
+    width: 395px;
+    background: white;
+    box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+    padding: 10px 0px 24px;
+    border-radius: 8px;
+}
+
+form .input-email,
+.input-password {
+
+    padding: 6px 15px;
+
+}
+
+.input-email input,
+.input-password input {
+    height: 50px;
+    width: 100%;
+    font-size: 17px;
+    padding: 14px 16px;
+    outline: none;
+    border-radius: 5px;
+    border-color: rgba(160, 161, 163, 0.252);
+}
+
+
+
+.input-email input:focus,
+.input-password input:focus {
+    border: 2px solid #0866ff;
+}
+
+.login-btn {
+    padding: 6px 15px;
+}
+.login-btn button a{
+text-decoration: none;
+color: white;
+}
+
+.login-btn button a:visited{
+    color: white;
+}
+
+.login-btn  button  {
+    height: 50px;
+    width: 100%;
+    background: #0866ff;
+    color: white;
+    outline: none;
+    border-radius: 8px;
+    border-color: #0866ff;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 0px 16px;
+}
+
+.login-btn  button:hover {
+    cursor: pointer;
+    background: rgba(21, 96, 217, 0.945);
+}
+
+.login-btn p {
+    font-size: 14px;
+    font-family: Helvetica, sans-serif;
+    color: #0866ff;
+    text-align: center;
+    margin-top: 16px;
+}
+
+.login-btn p:hover {
+    cursor: pointer;
+    text-decoration: underline;
+
+}
+
+hr {
+    position: relative;
+    top: 25px;
+    background: rgba(160, 161, 163, 0.252);
+}
+.Create-btn a{
+    
+    position: relative;
+    height: 50px;
+    width: 60%;
+    background: #42b72a;
+    color: white;
+    outline: none;
+    border-radius: 8px;
+    border-color: #42b72a;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 0px 16px;
+    margin: 0px 20%;
+    top: 35px;display: flex;
+   justify-content: center;
+   align-items: center;
+   text-decoration: none;
+   font-family:  Helvetica;
+}
+
+
+.Create-btn a:hover {
+    cursor: pointer;
+    background: #379c23;
+} 
+
+.right-box p {
+    text-align: center;
+    font-size: 16px;
+    font-family: Helvetica, sans-serif;
+    margin-top: 30px;
+}
+
+.right-box p a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+
+
+}
+
+.right-box p a:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+/* footer styling */
+
+
+/* .footer {
+    position: relative;
+    height: auto;
+    width: auto;
+    top: 250px;
+    background: #ffffff;
+}
+
+.footer-list {
+    margin-top: 50px;
+}
+
+.footer-list ul {
+    margin: 0px 300px;
+    line-height: 30px;
+}
+
+.footer hr {
+    margin: 0px 300px;
+}
+
+.footer-list ul a {
+    font-size: 14px;
+    padding-left: 15px;
+    color: #8a8d91;
+    font-family: Helvetica, sans-serif;
+}
+
+.footer-list ul a:hover {
+    cursor: pointer;
+    text-decoration: underline;
+    color: #000000c5;
+    font-weight: 600; */
+/* } */
